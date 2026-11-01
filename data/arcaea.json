@@ -1,9 +1,9 @@
 {
   "user": "CuSO4D",
-  "generated_at": 1792911410,
-  "ptt": 11.547,
-  "b50_ptt": 11.512,
-  "top10_ptt": 11.722,
+  "generated_at": 1793547366,
+  "ptt": 11.5507,
+  "b50_ptt": 11.5158,
+  "top10_ptt": 11.7254,
   "b50": [
     {
       "song_id": "viyellastears",
@@ -132,6 +132,22 @@
       "accuracy": 0.995102,
       "time": 1784443697,
       "jacket_url": "jackets/arcaea/swansong.webp"
+    },
+    {
+      "song_id": "andorxor",
+      "name": "ANDORXOR",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 99,
+      "score": 9948780,
+      "play_ptt": 11.6439,
+      "pure": 1044,
+      "max_pure": 913,
+      "far": 11,
+      "lost": 0,
+      "accuracy": 0.994787,
+      "time": 1793450765,
+      "jacket_url": "jackets/arcaea/andorxor.webp"
     },
     {
       "song_id": "lethaeus",
@@ -484,22 +500,6 @@
       "accuracy": 0.999057,
       "time": 1775371161,
       "jacket_url": "jackets/arcaea/darakunosono.webp"
-    },
-    {
-      "song_id": "andorxor",
-      "name": "ANDORXOR",
-      "rating_class": 2,
-      "difficulty": "Future",
-      "rating": 99,
-      "score": 9910880,
-      "play_ptt": 11.4544,
-      "pure": 1039,
-      "max_pure": 928,
-      "far": 13,
-      "lost": 3,
-      "accuracy": 0.990995,
-      "time": 1792759942,
-      "jacket_url": "jackets/arcaea/andorxor.webp"
     },
     {
       "song_id": "oshamascramble",
@@ -936,6 +936,22 @@
       "jacket_url": "jackets/arcaea/swansong.webp"
     },
     {
+      "song_id": "andorxor",
+      "name": "ANDORXOR",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 99,
+      "score": 9948780,
+      "play_ptt": 11.6439,
+      "pure": 1044,
+      "max_pure": 913,
+      "far": 11,
+      "lost": 0,
+      "accuracy": 0.994787,
+      "time": 1793450765,
+      "jacket_url": "jackets/arcaea/andorxor.webp"
+    },
+    {
       "song_id": "lethaeus",
       "name": "Lethaeus",
       "rating_class": 2,
@@ -950,22 +966,6 @@
       "accuracy": 0.998333,
       "time": 1787552645,
       "jacket_url": "jackets/arcaea/lethaeus.webp"
-    },
-    {
-      "song_id": "xxium",
-      "name": "Xxium and Purple haze",
-      "rating_class": 2,
-      "difficulty": "Future",
-      "rating": 99,
-      "score": 9941928,
-      "play_ptt": 11.6096,
-      "pure": 1175,
-      "max_pure": 1150,
-      "far": 0,
-      "lost": 7,
-      "accuracy": 0.994078,
-      "time": 1764254872,
-      "jacket_url": "jackets/arcaea/xxium.webp"
     }
   ],
   "trend": [
@@ -2284,8 +2284,12 @@
     {
       "at": 1792844972,
       "potential": 11.547
+    },
+    {
+      "at": 1793450765,
+      "potential": 11.5507
     }
   ],
   "trend_min": 10.6321,
-  "trend_max": 11.547
+  "trend_max": 11.5507
 }
