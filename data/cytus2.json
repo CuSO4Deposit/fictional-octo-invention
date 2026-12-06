@@ -1,8 +1,26 @@
 {
   "user": "CuSO4D",
-  "generated_at": 1793547366,
-  "b30_metric": 11.3509,
+  "generated_at": 1796546269,
+  "b30_metric": 11.6674,
   "b30": [
+    {
+      "song_id": "ivy001_007",
+      "name": "Purge",
+      "rating_class": 2,
+      "difficulty": "Chaos",
+      "rating": 12,
+      "metric": 12.9335,
+      "sp": 794,
+      "p": 18,
+      "g": 0,
+      "b": 0,
+      "m": 0,
+      "note": 812,
+      "total": 812,
+      "accuracy": 0.99335,
+      "time": 1796546261,
+      "jacket_url": "jackets/cytus2/ivy001_007.webp"
+    },
     {
       "song_id": "collide",
       "name": "Collide",

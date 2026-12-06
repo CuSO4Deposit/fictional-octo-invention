@@ -1,7 +1,26 @@
 {
   "user": "CuSO4D",
-  "generated_at": 1793547368,
+  "generated_at": 1796546270,
   "recent": [
+    {
+      "song_id": "ivy001_007",
+      "name": "Purge",
+      "rating_class": 2,
+      "difficulty": "Chaos",
+      "rating": 12,
+      "metric": 12.9335,
+      "sp": 794,
+      "p": 18,
+      "g": 0,
+      "b": 0,
+      "m": 0,
+      "note": 812,
+      "total": 812,
+      "accuracy": 0.99335,
+      "time": 1796546261,
+      "jacket_url": "jackets/cytus2/ivy001_007.webp",
+      "game": "cytus2"
+    },
     {
       "song_id": "ran",
       "name": "蘭",
@@ -492,23 +511,6 @@
       "note": 1358,
       "accuracy": 0.997975,
       "time": 1792904082,
-      "jacket_url": "jackets/phigros/Retribution.nmyKryexe.webp",
-      "game": "phigros"
-    },
-    {
-      "song_id": "Retribution.nmyKryexe",
-      "name": "Retribution",
-      "rating_class": 2,
-      "difficulty": "IN",
-      "rating": 16.2,
-      "metric": 15.9676,
-      "perfect": 1351,
-      "good": 4,
-      "bad": 0,
-      "miss": 3,
-      "note": 1358,
-      "accuracy": 0.99676,
-      "time": 1792903908,
       "jacket_url": "jackets/phigros/Retribution.nmyKryexe.webp",
       "game": "phigros"
     }
