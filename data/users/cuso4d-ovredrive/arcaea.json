@@ -1,0 +1,895 @@
+{
+  "user": "CuSO4D -OVREDRIVE-",
+  "generated_at": 1798302324,
+  "ptt": 11.5748,
+  "b50_ptt": 11.4746,
+  "top10_ptt": 11.9155,
+  "b50": [
+    {
+      "song_id": "halcyon",
+      "name": "Halcyon",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9944101,
+      "play_ptt": 12.2205,
+      "pure": 1218,
+      "max_pure": 1151,
+      "far": 4,
+      "lost": 5,
+      "accuracy": 0.994295,
+      "time": 1795939434,
+      "jacket_url": "jackets/arcaea/halcyon.webp"
+    },
+    {
+      "song_id": "kyorenromance",
+      "name": "狂恋ROMANCE",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 107,
+      "score": 9899355,
+      "play_ptt": 12.1968,
+      "pure": 1496,
+      "max_pure": 1396,
+      "far": 15,
+      "lost": 8,
+      "accuracy": 0.989796,
+      "time": 1795938546,
+      "jacket_url": "jackets/arcaea/kyorenromance.webp"
+    },
+    {
+      "song_id": "dropdead",
+      "name": "overdead.",
+      "rating_class": 3,
+      "difficulty": "Beyond",
+      "rating": 105,
+      "score": 9921566,
+      "play_ptt": 12.1078,
+      "pure": 1488,
+      "max_pure": 1407,
+      "far": 6,
+      "lost": 9,
+      "accuracy": 0.992016,
+      "time": 1795932186,
+      "jacket_url": "jackets/arcaea/dropdead.webp"
+    },
+    {
+      "song_id": "cyanine",
+      "name": "cyanine",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 106,
+      "score": 9860147,
+      "play_ptt": 11.9007,
+      "pure": 1150,
+      "max_pure": 1053,
+      "far": 9,
+      "lost": 12,
+      "accuracy": 0.985909,
+      "time": 1795930159,
+      "jacket_url": "jackets/arcaea/cyanine.webp"
+    },
+    {
+      "song_id": "gloryroad",
+      "name": "GLORY：ROAD",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9879642,
+      "play_ptt": 11.8982,
+      "pure": 1452,
+      "max_pure": 1346,
+      "far": 18,
+      "lost": 9,
+      "accuracy": 0.98783,
+      "time": 1795940759,
+      "jacket_url": "jackets/arcaea/gloryroad.webp"
+    },
+    {
+      "song_id": "rainofconflict",
+      "name": "Rain of Conflict in a Radiant Abyss",
+      "rating_class": 4,
+      "difficulty": "Eternal",
+      "rating": 105,
+      "score": 9868819,
+      "play_ptt": 11.8441,
+      "pure": 1227,
+      "max_pure": 1137,
+      "far": 7,
+      "lost": 13,
+      "accuracy": 0.986768,
+      "time": 1797671761,
+      "jacket_url": "jackets/arcaea/rainofconflict.webp"
+    },
+    {
+      "song_id": "overwhelm",
+      "name": "Overwhelm",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 106,
+      "score": 9841210,
+      "play_ptt": 11.806,
+      "pure": 1224,
+      "max_pure": 1083,
+      "far": 14,
+      "lost": 13,
+      "accuracy": 0.984013,
+      "time": 1795941203,
+      "jacket_url": "jackets/arcaea/overwhelm.webp"
+    },
+    {
+      "song_id": "alephzero",
+      "name": "Aleph-0",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9859339,
+      "play_ptt": 11.7967,
+      "pure": 895,
+      "max_pure": 798,
+      "far": 22,
+      "lost": 2,
+      "accuracy": 0.985854,
+      "time": 1795941825,
+      "jacket_url": "jackets/arcaea/alephzero.webp"
+    },
+    {
+      "song_id": "corpssansorganes",
+      "name": "corps-sans-organes",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 106,
+      "score": 9819859,
+      "play_ptt": 11.6993,
+      "pure": 1047,
+      "max_pure": 918,
+      "far": 21,
+      "lost": 9,
+      "accuracy": 0.981894,
+      "time": 1795939652,
+      "jacket_url": "jackets/arcaea/corpssansorganes.webp"
+    },
+    {
+      "song_id": "ringedgenesis",
+      "name": "Ringed Genesis",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 108,
+      "score": 9765400,
+      "play_ptt": 11.6847,
+      "pure": 1113,
+      "max_pure": 1003,
+      "far": 12,
+      "lost": 21,
+      "accuracy": 0.97644,
+      "time": 1795938713,
+      "jacket_url": "jackets/arcaea/ringedgenesis.webp"
+    },
+    {
+      "song_id": "judgement",
+      "name": "Judgement",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9826678,
+      "play_ptt": 11.6334,
+      "pure": 1396,
+      "max_pure": 1260,
+      "far": 22,
+      "lost": 14,
+      "accuracy": 0.982542,
+      "time": 1795955937,
+      "jacket_url": "jackets/arcaea/judgement.webp"
+    },
+    {
+      "song_id": "un",
+      "name": "un",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 99,
+      "score": 9928160,
+      "play_ptt": 11.5408,
+      "pure": 1485,
+      "max_pure": 1396,
+      "far": 12,
+      "lost": 5,
+      "accuracy": 0.992676,
+      "time": 1798295208,
+      "jacket_url": "jackets/arcaea/un.webp"
+    },
+    {
+      "song_id": "crimsonthrone",
+      "name": "Crimson Throne",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 106,
+      "score": 9780302,
+      "play_ptt": 11.5343,
+      "pure": 1273,
+      "max_pure": 1171,
+      "far": 22,
+      "lost": 18,
+      "accuracy": 0.977913,
+      "time": 1798296001,
+      "jacket_url": "jackets/arcaea/crimsonthrone.webp"
+    },
+    {
+      "song_id": "amekagura",
+      "name": "雨神楽",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 99,
+      "score": 9926628,
+      "play_ptt": 11.5331,
+      "pure": 1062,
+      "max_pure": 978,
+      "far": 12,
+      "lost": 2,
+      "accuracy": 0.992565,
+      "time": 1798199365,
+      "jacket_url": "jackets/arcaea/amekagura.webp"
+    },
+    {
+      "song_id": "ember",
+      "name": "Ember",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 99,
+      "score": 9926230,
+      "play_ptt": 11.5312,
+      "pure": 1060,
+      "max_pure": 997,
+      "far": 4,
+      "lost": 6,
+      "accuracy": 0.992523,
+      "time": 1796528292,
+      "jacket_url": "jackets/arcaea/ember.webp"
+    },
+    {
+      "song_id": "designant",
+      "name": "Designant.",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 109,
+      "score": 9687570,
+      "play_ptt": 11.5252,
+      "pure": 1689,
+      "max_pure": 1485,
+      "far": 47,
+      "lost": 32,
+      "accuracy": 0.968609,
+      "time": 1798296527,
+      "jacket_url": "jackets/arcaea/designant.webp"
+    },
+    {
+      "song_id": "worldender",
+      "name": "魔王",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 100,
+      "score": 9899039,
+      "play_ptt": 11.4952,
+      "pure": 1206,
+      "max_pure": 1080,
+      "far": 13,
+      "lost": 6,
+      "accuracy": 0.989796,
+      "time": 1797674358,
+      "jacket_url": "jackets/arcaea/worldender.webp"
+    },
+    {
+      "song_id": "vainspire",
+      "name": "Vainspire",
+      "rating_class": 4,
+      "difficulty": "Eternal",
+      "rating": 99,
+      "score": 9908373,
+      "play_ptt": 11.4419,
+      "pure": 1117,
+      "max_pure": 1048,
+      "far": 11,
+      "lost": 5,
+      "accuracy": 0.990733,
+      "time": 1797769793,
+      "jacket_url": "jackets/arcaea/vainspire.webp"
+    },
+    {
+      "song_id": "seclusion",
+      "name": "Seclusion",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 106,
+      "score": 9740390,
+      "play_ptt": 11.4013,
+      "pure": 1094,
+      "max_pure": 991,
+      "far": 17,
+      "lost": 21,
+      "accuracy": 0.97394,
+      "time": 1795939226,
+      "jacket_url": "jackets/arcaea/seclusion.webp"
+    },
+    {
+      "song_id": "alterego",
+      "name": "ALTER EGO",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9762516,
+      "play_ptt": 11.3751,
+      "pure": 1418,
+      "max_pure": 1261,
+      "far": 26,
+      "lost": 22,
+      "accuracy": 0.976126,
+      "time": 1798296234,
+      "jacket_url": "jackets/arcaea/alterego.webp"
+    },
+    {
+      "song_id": "unknownlevels",
+      "name": "UNKNOWN LEVELS",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 106,
+      "score": 9731162,
+      "play_ptt": 11.3705,
+      "pure": 1102,
+      "max_pure": 962,
+      "far": 32,
+      "lost": 15,
+      "accuracy": 0.97302,
+      "time": 1795939019,
+      "jacket_url": "jackets/arcaea/unknownlevels.webp"
+    },
+    {
+      "song_id": "hypnotize",
+      "name": "Hypnotize",
+      "rating_class": 4,
+      "difficulty": "Eternal",
+      "rating": 99,
+      "score": 9893644,
+      "play_ptt": 11.3682,
+      "pure": 1145,
+      "max_pure": 1033,
+      "far": 13,
+      "lost": 6,
+      "accuracy": 0.989261,
+      "time": 1798030419,
+      "jacket_url": "jackets/arcaea/hypnotize.webp"
+    },
+    {
+      "song_id": "tiferet",
+      "name": "Tiferet",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 103,
+      "score": 9807559,
+      "play_ptt": 11.3378,
+      "pure": 1052,
+      "max_pure": 930,
+      "far": 26,
+      "lost": 8,
+      "accuracy": 0.980663,
+      "time": 1798301065,
+      "jacket_url": "jackets/arcaea/tiferet.webp"
+    },
+    {
+      "song_id": "kamippoi",
+      "name": "神っぽいな",
+      "rating_class": 4,
+      "difficulty": "Eternal",
+      "rating": 100,
+      "score": 9862061,
+      "play_ptt": 11.3103,
+      "pure": 1092,
+      "max_pure": 950,
+      "far": 17,
+      "lost": 7,
+      "accuracy": 0.986111,
+      "time": 1797519913,
+      "jacket_url": "jackets/arcaea/kamippoi.webp"
+    },
+    {
+      "song_id": "override",
+      "name": "オーバーライド",
+      "rating_class": 4,
+      "difficulty": "Eternal",
+      "rating": 102,
+      "score": 9820913,
+      "play_ptt": 11.3046,
+      "pure": 1059,
+      "max_pure": 969,
+      "far": 9,
+      "lost": 15,
+      "accuracy": 0.981994,
+      "time": 1797519707,
+      "jacket_url": "jackets/arcaea/override.webp"
+    },
+    {
+      "song_id": "logos",
+      "name": "Logos",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 102,
+      "score": 9818237,
+      "play_ptt": 11.2912,
+      "pure": 1012,
+      "max_pure": 930,
+      "far": 18,
+      "lost": 10,
+      "accuracy": 0.981731,
+      "time": 1798295701,
+      "jacket_url": "jackets/arcaea/logos.webp"
+    },
+    {
+      "song_id": "thirdsun",
+      "name": "Third Sun",
+      "rating_class": 4,
+      "difficulty": "Eternal",
+      "rating": 100,
+      "score": 9837899,
+      "play_ptt": 11.1895,
+      "pure": 1018,
+      "max_pure": 891,
+      "far": 16,
+      "lost": 9,
+      "accuracy": 0.983701,
+      "time": 1797952099,
+      "jacket_url": "jackets/arcaea/thirdsun.webp"
+    },
+    {
+      "song_id": "gensounosatellite",
+      "name": "幻想のサテライト",
+      "rating_class": 4,
+      "difficulty": "Eternal",
+      "rating": 101,
+      "score": 9799046,
+      "play_ptt": 11.0968,
+      "pure": 1103,
+      "max_pure": 978,
+      "far": 26,
+      "lost": 10,
+      "accuracy": 0.979807,
+      "time": 1797952907,
+      "jacket_url": "jackets/arcaea/gensounosatellite.webp"
+    },
+    {
+      "song_id": "blazingair",
+      "name": "BlazinG AIR",
+      "rating_class": 4,
+      "difficulty": "Eternal",
+      "rating": 101,
+      "score": 9775100,
+      "play_ptt": 11.017,
+      "pure": 1093,
+      "max_pure": 964,
+      "far": 21,
+      "lost": 15,
+      "accuracy": 0.977414,
+      "time": 1797952286,
+      "jacket_url": "jackets/arcaea/blazingair.webp"
+    },
+    {
+      "song_id": "thirdavenue",
+      "name": "3rd Avenue",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 92,
+      "score": 9960608,
+      "play_ptt": 11.003,
+      "pure": 745,
+      "max_pure": 715,
+      "far": 0,
+      "lost": 3,
+      "accuracy": 0.995989,
+      "time": 1798301428,
+      "jacket_url": "jackets/arcaea/thirdavenue.webp"
+    },
+    {
+      "song_id": "balor",
+      "name": "Balor",
+      "rating_class": 4,
+      "difficulty": "Eternal",
+      "rating": 101,
+      "score": 9763745,
+      "play_ptt": 10.9791,
+      "pure": 1105,
+      "max_pure": 1004,
+      "far": 12,
+      "lost": 21,
+      "accuracy": 0.976274,
+      "time": 1797861629,
+      "jacket_url": "jackets/arcaea/balor.webp"
+    },
+    {
+      "song_id": "megalovaniarmx",
+      "name": "MEGALOVANIA (Camellia Remix)",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 98,
+      "score": 9830227,
+      "play_ptt": 10.9511,
+      "pure": 1317,
+      "max_pure": 1231,
+      "far": 10,
+      "lost": 18,
+      "accuracy": 0.9829,
+      "time": 1797507668,
+      "jacket_url": "jackets/arcaea/megalovaniarmx.webp"
+    },
+    {
+      "song_id": "bbkkbkk",
+      "name": "B.B.K.K.B.K.K.",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 97,
+      "score": 9842035,
+      "play_ptt": 10.9102,
+      "pure": 953,
+      "max_pure": 847,
+      "far": 15,
+      "lost": 8,
+      "accuracy": 0.984119,
+      "time": 1798206424,
+      "jacket_url": "jackets/arcaea/bbkkbkk.webp"
+    },
+    {
+      "song_id": "astralquant",
+      "name": "Astral Quantization",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 106,
+      "score": 9572440,
+      "play_ptt": 10.8415,
+      "pure": 1299,
+      "max_pure": 1115,
+      "far": 59,
+      "lost": 30,
+      "accuracy": 0.957133,
+      "time": 1795964008,
+      "jacket_url": "jackets/arcaea/astralquant.webp"
+    }
+  ],
+  "top10": [
+    {
+      "song_id": "halcyon",
+      "name": "Halcyon",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9944101,
+      "play_ptt": 12.2205,
+      "pure": 1218,
+      "max_pure": 1151,
+      "far": 4,
+      "lost": 5,
+      "accuracy": 0.994295,
+      "time": 1795939434,
+      "jacket_url": "jackets/arcaea/halcyon.webp"
+    },
+    {
+      "song_id": "kyorenromance",
+      "name": "狂恋ROMANCE",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 107,
+      "score": 9899355,
+      "play_ptt": 12.1968,
+      "pure": 1496,
+      "max_pure": 1396,
+      "far": 15,
+      "lost": 8,
+      "accuracy": 0.989796,
+      "time": 1795938546,
+      "jacket_url": "jackets/arcaea/kyorenromance.webp"
+    },
+    {
+      "song_id": "dropdead",
+      "name": "overdead.",
+      "rating_class": 3,
+      "difficulty": "Beyond",
+      "rating": 105,
+      "score": 9921566,
+      "play_ptt": 12.1078,
+      "pure": 1488,
+      "max_pure": 1407,
+      "far": 6,
+      "lost": 9,
+      "accuracy": 0.992016,
+      "time": 1795932186,
+      "jacket_url": "jackets/arcaea/dropdead.webp"
+    },
+    {
+      "song_id": "cyanine",
+      "name": "cyanine",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 106,
+      "score": 9860147,
+      "play_ptt": 11.9007,
+      "pure": 1150,
+      "max_pure": 1053,
+      "far": 9,
+      "lost": 12,
+      "accuracy": 0.985909,
+      "time": 1795930159,
+      "jacket_url": "jackets/arcaea/cyanine.webp"
+    },
+    {
+      "song_id": "gloryroad",
+      "name": "GLORY：ROAD",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9879642,
+      "play_ptt": 11.8982,
+      "pure": 1452,
+      "max_pure": 1346,
+      "far": 18,
+      "lost": 9,
+      "accuracy": 0.98783,
+      "time": 1795940759,
+      "jacket_url": "jackets/arcaea/gloryroad.webp"
+    },
+    {
+      "song_id": "rainofconflict",
+      "name": "Rain of Conflict in a Radiant Abyss",
+      "rating_class": 4,
+      "difficulty": "Eternal",
+      "rating": 105,
+      "score": 9868819,
+      "play_ptt": 11.8441,
+      "pure": 1227,
+      "max_pure": 1137,
+      "far": 7,
+      "lost": 13,
+      "accuracy": 0.986768,
+      "time": 1797671761,
+      "jacket_url": "jackets/arcaea/rainofconflict.webp"
+    },
+    {
+      "song_id": "overwhelm",
+      "name": "Overwhelm",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 106,
+      "score": 9841210,
+      "play_ptt": 11.806,
+      "pure": 1224,
+      "max_pure": 1083,
+      "far": 14,
+      "lost": 13,
+      "accuracy": 0.984013,
+      "time": 1795941203,
+      "jacket_url": "jackets/arcaea/overwhelm.webp"
+    },
+    {
+      "song_id": "alephzero",
+      "name": "Aleph-0",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9859339,
+      "play_ptt": 11.7967,
+      "pure": 895,
+      "max_pure": 798,
+      "far": 22,
+      "lost": 2,
+      "accuracy": 0.985854,
+      "time": 1795941825,
+      "jacket_url": "jackets/arcaea/alephzero.webp"
+    },
+    {
+      "song_id": "corpssansorganes",
+      "name": "corps-sans-organes",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 106,
+      "score": 9819859,
+      "play_ptt": 11.6993,
+      "pure": 1047,
+      "max_pure": 918,
+      "far": 21,
+      "lost": 9,
+      "accuracy": 0.981894,
+      "time": 1795939652,
+      "jacket_url": "jackets/arcaea/corpssansorganes.webp"
+    },
+    {
+      "song_id": "ringedgenesis",
+      "name": "Ringed Genesis",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 108,
+      "score": 9765400,
+      "play_ptt": 11.6847,
+      "pure": 1113,
+      "max_pure": 1003,
+      "far": 12,
+      "lost": 21,
+      "accuracy": 0.97644,
+      "time": 1795938713,
+      "jacket_url": "jackets/arcaea/ringedgenesis.webp"
+    }
+  ],
+  "trend": [
+    {
+      "at": 1795929208,
+      "potential": 11.5727
+    },
+    {
+      "at": 1795929708,
+      "potential": 11.8794
+    },
+    {
+      "at": 1795930159,
+      "potential": 11.9007
+    },
+    {
+      "at": 1795931204,
+      "potential": 11.7131
+    },
+    {
+      "at": 1795931387,
+      "potential": 11.9543
+    },
+    {
+      "at": 1795932186,
+      "potential": 12.0043
+    },
+    {
+      "at": 1795938546,
+      "potential": 12.0684
+    },
+    {
+      "at": 1795938713,
+      "potential": 11.9725
+    },
+    {
+      "at": 1795939019,
+      "potential": 11.8521
+    },
+    {
+      "at": 1795939226,
+      "potential": 11.777
+    },
+    {
+      "at": 1795939434,
+      "potential": 11.8403
+    },
+    {
+      "at": 1795939652,
+      "potential": 11.8227
+    },
+    {
+      "at": 1795940759,
+      "potential": 11.8311
+    },
+    {
+      "at": 1795941203,
+      "potential": 11.8286
+    },
+    {
+      "at": 1795941825,
+      "potential": 11.8474
+    },
+    {
+      "at": 1795955937,
+      "potential": 11.8482
+    },
+    {
+      "at": 1795964008,
+      "potential": 11.8044
+    },
+    {
+      "at": 1796528292,
+      "potential": 11.793
+    },
+    {
+      "at": 1797507668,
+      "potential": 11.7594
+    },
+    {
+      "at": 1797507876,
+      "potential": 11.7352
+    },
+    {
+      "at": 1797508073,
+      "potential": 11.7162
+    },
+    {
+      "at": 1797519707,
+      "potential": 11.7015
+    },
+    {
+      "at": 1797519913,
+      "potential": 11.688
+    },
+    {
+      "at": 1797520109,
+      "potential": 11.6724
+    },
+    {
+      "at": 1797671761,
+      "potential": 11.7002
+    },
+    {
+      "at": 1797674358,
+      "potential": 11.6936
+    },
+    {
+      "at": 1797769793,
+      "potential": 11.7007
+    },
+    {
+      "at": 1797770358,
+      "potential": 11.6654
+    },
+    {
+      "at": 1797861629,
+      "potential": 11.6782
+    },
+    {
+      "at": 1797952099,
+      "potential": 11.6634
+    },
+    {
+      "at": 1797952286,
+      "potential": 11.6444
+    },
+    {
+      "at": 1797952907,
+      "potential": 11.6287
+    },
+    {
+      "at": 1797954367,
+      "potential": 11.5902
+    },
+    {
+      "at": 1798030419,
+      "potential": 11.5968
+    },
+    {
+      "at": 1798199365,
+      "potential": 11.595
+    },
+    {
+      "at": 1798206424,
+      "potential": 11.6131
+    },
+    {
+      "at": 1798295208,
+      "potential": 11.6112
+    },
+    {
+      "at": 1798295701,
+      "potential": 11.603
+    },
+    {
+      "at": 1798296001,
+      "potential": 11.6013
+    },
+    {
+      "at": 1798296234,
+      "potential": 11.5958
+    },
+    {
+      "at": 1798296527,
+      "potential": 11.5941
+    },
+    {
+      "at": 1798301057,
+      "potential": 11.5832
+    },
+    {
+      "at": 1798301065,
+      "potential": 11.5881
+    },
+    {
+      "at": 1798301428,
+      "potential": 11.5748
+    }
+  ],
+  "trend_min": 11.5727,
+  "trend_max": 12.0684
+}
