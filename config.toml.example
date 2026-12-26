@@ -16,5 +16,8 @@ info_dir = "/path/to/phigros"
 
 [pages]
 user = "your_user_id"
+# Optional Y-Offline DB usernames whose records are merged into this page.
+# Defaults to `user` alone.
+# db_users = ["your_user_id", "your_second_db_user"]
 # PJSK jacket CDN base URL
 pjsk_jacket_cdn = "https://storage.sekai.best/sekai-jp-assets"
