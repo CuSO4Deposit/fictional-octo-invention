@@ -20,7 +20,11 @@ block content %}
   {% for r in data.b30 %}
   <div class="card">
     <div class="card-jacket">
-      <img src="{{ r.jacket_url }}" alt="{{ r.name }}" loading="lazy" />
+      <img
+        src="{{ base }}{{ r.jacket_url }}"
+        alt="{{ r.name }}"
+        loading="lazy"
+      />
     </div>
     <div class="card-body">
       <div class="card-title">{{ r.name }}</div>

@@ -54,7 +54,11 @@
   {% for r in data.b50 %}
   <div class="card{% if loop.index <= 10 %} card-top10{% endif %}">
     <div class="card-jacket">
-      <img src="{{ r.jacket_url }}" alt="{{ r.name }}" loading="lazy" />
+      <img
+        src="{{ base }}{{ r.jacket_url }}"
+        alt="{{ r.name }}"
+        loading="lazy"
+      />
     </div>
     <div class="card-body">
       <div class="card-title">

@@ -78,6 +78,17 @@ nav a:hover {
   color: #fff;
 }
 
+.profile-links {
+  margin-left: auto;
+  display: flex;
+  gap: 0.75rem;
+}
+
+.profile-current {
+  color: #fff;
+  font-size: 0.9rem;
+}
+
 main {
   max-width: 1200px;
   margin: 0 auto;

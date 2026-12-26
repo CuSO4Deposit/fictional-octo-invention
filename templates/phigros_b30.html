@@ -32,7 +32,11 @@ pjsk %}<a href="pjsk_b30.html">PJSK B30</a>{% endif %} {% if cytus2 %}<a
   {% for r in data.b27 %}
   <div class="card">
     <div class="card-jacket">
-      <img src="{{ r.jacket_url }}" alt="{{ r.name }}" loading="lazy" />
+      <img
+        src="{{ base }}{{ r.jacket_url }}"
+        alt="{{ r.name }}"
+        loading="lazy"
+      />
     </div>
     <div class="card-body">
       <div class="card-title">{{ r.name }}</div>
@@ -65,7 +69,11 @@ pjsk %}<a href="pjsk_b30.html">PJSK B30</a>{% endif %} {% if cytus2 %}<a
   {% for r in data.phi %}
   <div class="card card-phi">
     <div class="card-jacket">
-      <img src="{{ r.jacket_url }}" alt="{{ r.name }}" loading="lazy" />
+      <img
+        src="{{ base }}{{ r.jacket_url }}"
+        alt="{{ r.name }}"
+        loading="lazy"
+      />
     </div>
     <div class="card-body">
       <div class="card-title">{{ r.name }}<span class="phi-badge">Φ</span></div>

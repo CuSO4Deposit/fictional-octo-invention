@@ -1,6 +1,8 @@
 """Generate JSON data from Y-Offline database for static page building."""
 
 import json
+import re
+import shutil
 import ssl
 import time
 import tomllib
@@ -17,6 +19,7 @@ from y_offline.pjsk.utils import create_manager as pjsk_create_manager
 from y_offline.utils import Config
 
 DATA_DIR = Path("data")
+USERS_DATA_DIR = DATA_DIR / "users"
 JACKET_DIR = DATA_DIR / "jackets"
 JACKET_SIZE = 160
 
@@ -66,58 +69,23 @@ def load_config() -> tuple[Config, dict]:
     return config, pages
 
 
-def page_db_users(pages: dict, display_user: str) -> list[str]:
-    """Y-Offline DB usernames whose records are merged into the page."""
-    configured = pages.get("db_users")
-    if configured is None:
-        return [display_user]
-    if not isinstance(configured, list) or not all(
-        isinstance(user, str) and user for user in configured
+def page_users(pages: dict) -> list[str]:
+    users = pages.get("users")
+    if users is None:
+        users = [pages.get("user", "unknown")]
+    if (
+        not isinstance(users, list)
+        or not users
+        or not all(isinstance(user, str) and user for user in users)
     ):
-        msg = "[pages].db_users must be a list of non-empty usernames"
+        msg = "[pages].users must be a non-empty list of usernames"
         raise ValueError(msg)
-    return list(dict.fromkeys(configured))
+    return list(dict.fromkeys(users))
 
 
-def records_for_users(
-    mgr, table: str, users: list[str], *, order, limit: int | None = None
-) -> list:
-    records = []
-    for user in users:
-        records.extend(
-            mgr._select_play_record(table, user=user, order=order, limit=limit)
-        )
-    field = order[0].strip("[]")
-    records.sort(
-        key=lambda record: getattr(record, field),
-        reverse=order[1].upper() == "DESC",
-    )
-    return records
-
-
-def best_pool(records: list, capacity: int) -> list:
-    per_chart = {}
-    for record in records:
-        key = (record.song_id, record.rating_class)
-        current = per_chart.get(key)
-        if current is None or record.metric() > current.metric():
-            per_chart[key] = record
-    pool = sorted(per_chart.values(), key=lambda record: record.metric(), reverse=True)
-    return pool[:capacity]
-
-
-def arcaea_potential_trend(steps: list) -> list[dict]:
-    trend = []
-    last = None
-    for record, pool in steps:
-        top10 = pool[:10]
-        denominator = len(pool) + len(top10)
-        total = sum(r.play_ptt for r in pool) + sum(r.play_ptt for r in top10)
-        potential = total / denominator if denominator else 0.0
-        if last is None or potential != last:
-            trend.append({"at": record.time, "potential": round(potential, 4)})
-            last = potential
-    return trend
+def user_slug(user: str) -> str:
+    slug = re.sub(r"[^a-z0-9]+", "-", user.lower()).strip("-")
+    return slug or "user"
 
 
 def download_jacket(
@@ -369,16 +337,13 @@ def build_pjsk_asset_map(musics_path: Path) -> dict[str, str]:
     return {str(m["id"]): m["assetbundleName"] for m in musics}
 
 
-def generate_arcaea(config: Config, user: str, db_users: list[str]) -> None:
+def generate_arcaea(config: Config, user: str, out_dir: Path) -> None:
     mgr = arcaea_create_manager(config)
     # The pool is replayed from records rather than read from the cached `*_best`
     # table, so the page stays consistent with the trend even when the live pool
     # has not been reindexed to the v7.0 capacity (30 -> 50). The ptt, top10 and
     # trend below all share this one replay.
-    records_asc = records_for_users(
-        mgr, "arcaea_record", db_users, order=("[time]", "ASC")
-    )
-    steps = replay_best(records_asc, mgr.best_capacity)
+    steps = replay_best(mgr._records_asc(user), mgr.best_capacity)
     b50 = steps[-1][1] if steps else []
     top10 = b50[:10]
 
@@ -403,7 +368,10 @@ def generate_arcaea(config: Config, user: str, db_users: list[str]) -> None:
     def ser(r):
         return serialize_arcaea_record(r, name_jp_map, name_en_map, overrides)
 
-    trend = arcaea_potential_trend(steps)
+    trend = [
+        {"at": p.at, "potential": round(p.potential, 4)}
+        for p in mgr.potential_trend(user)
+    ]
 
     data = {
         "user": user,
@@ -418,16 +386,15 @@ def generate_arcaea(config: Config, user: str, db_users: list[str]) -> None:
         "trend_max": max((p["potential"] for p in trend), default=0.0),
     }
 
-    out = DATA_DIR / "arcaea.json"
+    out = out_dir / "arcaea.json"
     out.write_text(json.dumps(data, ensure_ascii=False, indent=2))
     print(f"Generated {out} ({len(b50)} b50, top10 double weight)")
 
 
-def generate_pjsk(config: Config, user: str, db_users: list[str], cdn: str) -> None:
+def generate_pjsk(config: Config, user: str, cdn: str, out_dir: Path) -> None:
     mgr = pjsk_create_manager(config)
     asset_map = build_pjsk_asset_map(config.pjsk.musics_json_path)
-    records = records_for_users(mgr, "pjsk_record", db_users, order=("[time]", "ASC"))
-    b30 = best_pool(records, mgr.best_capacity)
+    b30 = mgr.best(user)
 
     data = {
         "user": user,
@@ -435,15 +402,14 @@ def generate_pjsk(config: Config, user: str, db_users: list[str], cdn: str) -> N
         "b30": [serialize_pjsk_record(r, asset_map, cdn) for r in b30],
     }
 
-    out = DATA_DIR / "pjsk.json"
+    out = out_dir / "pjsk.json"
     out.write_text(json.dumps(data, ensure_ascii=False, indent=2))
     print(f"Generated {out} ({len(b30)} b30)")
 
 
-def generate_cytus2(config: Config, user: str, db_users: list[str], cdn: str) -> None:
+def generate_cytus2(config: Config, user: str, cdn: str, out_dir: Path) -> None:
     mgr = cytus2_create_manager(config)
-    records = records_for_users(mgr, "cytus2_record", db_users, order=("[time]", "ASC"))
-    b30 = best_pool(records, mgr.best_capacity)
+    b30 = mgr.best(user)
     overrides = _load_cytus2_overrides()
 
     b30_metric = sum(r.metric() for r in b30) / max(len(b30), 1)
@@ -455,32 +421,32 @@ def generate_cytus2(config: Config, user: str, db_users: list[str], cdn: str) ->
         "b30": [serialize_cytus2_record(r, overrides, cdn) for r in b30],
     }
 
-    out = DATA_DIR / "cytus2.json"
+    out = out_dir / "cytus2.json"
     out.write_text(json.dumps(data, ensure_ascii=False, indent=2))
     print(f"Generated {out} ({len(b30)} b30)")
 
 
-def generate_phigros(config: Config, user: str, db_users: list[str], cdn: str) -> None:
+def generate_phigros(config: Config, user: str, cdn: str, out_dir: Path) -> None:
     mgr = phigros_create_manager(config)
-    records = records_for_users(
-        mgr, "phigros_record", db_users, order=("[time]", "ASC")
-    )
-    rks, b27, phi = mgr._rks_from_pool(best_pool(records, mgr.best_capacity))
+    result = mgr.rks(user)
 
     data = {
         "user": user,
         "generated_at": int(time.time()),
-        "rks": round(rks, 4),
-        "b27": [serialize_phigros_record(r, cdn) for r in b27],
-        "phi": [serialize_phigros_record(r, cdn) for r in phi],
+        "rks": round(result.value, 4),
+        "b27": [serialize_phigros_record(r, cdn) for r in result.b27],
+        "phi": [serialize_phigros_record(r, cdn) for r in result.phi],
     }
 
-    out = DATA_DIR / "phigros.json"
+    out = out_dir / "phigros.json"
     out.write_text(json.dumps(data, ensure_ascii=False, indent=2))
-    print(f"Generated {out} ({len(b27)} b27, {len(phi)} phi, rks {rks:.4f})")
+    print(
+        f"Generated {out} ({len(result.b27)} b27, {len(result.phi)} phi, "
+        f"rks {result.value:.4f})"
+    )
 
 
-def generate_recent(config: Config, user: str, db_users: list[str], cdn: str) -> None:
+def generate_recent(config: Config, user: str, cdn: str, out_dir: Path) -> None:
     recent: list[dict] = []
 
     if config.arcaea:
@@ -494,8 +460,8 @@ def generate_recent(config: Config, user: str, db_users: list[str], cdn: str) ->
         overrides = _load_arcaea_overrides()
         recent.extend(
             serialize_arcaea_recent_record(r, name_jp_map, name_en_map, overrides)
-            for r in records_for_users(
-                mgr, "arcaea_record", db_users, order=("[time]", "DESC"), limit=30
+            for r in mgr._select_play_record(
+                "arcaea_record", user=user, limit=30, order=("[time]", "DESC")
             )
         )
 
@@ -503,10 +469,7 @@ def generate_recent(config: Config, user: str, db_users: list[str], cdn: str) ->
         mgr = pjsk_create_manager(config)
         asset_map = build_pjsk_asset_map(config.pjsk.musics_json_path)
         recent.extend(
-            serialize_pjsk_recent_record(r, asset_map, cdn)
-            for r in records_for_users(
-                mgr, "pjsk_record", db_users, order=("[time]", "DESC"), limit=30
-            )
+            serialize_pjsk_recent_record(r, asset_map, cdn) for r in mgr.records(user)
         )
 
     if config.cytus2:
@@ -514,18 +477,14 @@ def generate_recent(config: Config, user: str, db_users: list[str], cdn: str) ->
         cytus2_overrides = _load_cytus2_overrides()
         recent.extend(
             serialize_cytus2_recent_record(r, cytus2_overrides, DEFAULT_CYTUS2_CDN)
-            for r in records_for_users(
-                mgr, "cytus2_record", db_users, order=("[time]", "DESC"), limit=30
-            )
+            for r in mgr._select_play_record("cytus2_record", user=user, limit=30)
         )
 
     if config.phigros:
         mgr = phigros_create_manager(config)
         recent.extend(
             serialize_phigros_recent_record(r, DEFAULT_PHIGROS_CDN)
-            for r in records_for_users(
-                mgr, "phigros_record", db_users, order=("[time]", "DESC"), limit=30
-            )
+            for r in mgr._select_play_record("phigros_record", user=user, limit=30)
         )
 
     recent.sort(key=lambda r: r["time"], reverse=True)
@@ -535,29 +494,48 @@ def generate_recent(config: Config, user: str, db_users: list[str], cdn: str) ->
         "recent": recent[:30],
     }
 
-    out = DATA_DIR / "recent.json"
+    out = out_dir / "recent.json"
     out.write_text(json.dumps(data, ensure_ascii=False, indent=2))
     print(f"Generated {out} ({len(data['recent'])} recent)")
 
 
+def generate_profile(config: Config, user: str, cdn: str, out_dir: Path) -> None:
+    if config.arcaea:
+        generate_arcaea(config, user, out_dir)
+    if config.pjsk:
+        generate_pjsk(config, user, cdn, out_dir)
+    if config.cytus2:
+        generate_cytus2(config, user, DEFAULT_CYTUS2_CDN, out_dir)
+    if config.phigros:
+        generate_phigros(config, user, DEFAULT_PHIGROS_CDN, out_dir)
+    if config.arcaea or config.pjsk or config.cytus2 or config.phigros:
+        generate_recent(config, user, cdn, out_dir)
+
+
 def main():
     config, pages = load_config()
-    user = pages.get("user", "unknown")
-    db_users = page_db_users(pages, user)
+    users = page_users(pages)
     cdn = pages.get("pjsk_jacket_cdn", DEFAULT_PJSK_CDN)
 
     DATA_DIR.mkdir(exist_ok=True)
+    if USERS_DATA_DIR.exists():
+        shutil.rmtree(USERS_DATA_DIR)
 
-    if config.arcaea:
-        generate_arcaea(config, user, db_users)
-    if config.pjsk:
-        generate_pjsk(config, user, db_users, cdn)
-    if config.cytus2:
-        generate_cytus2(config, user, db_users, DEFAULT_CYTUS2_CDN)
-    if config.phigros:
-        generate_phigros(config, user, db_users, DEFAULT_PHIGROS_CDN)
-    if config.arcaea or config.pjsk or config.cytus2 or config.phigros:
-        generate_recent(config, user, db_users, cdn)
+    used_slugs: set[str] = set()
+    for index, user in enumerate(users):
+        if index == 0:
+            out_dir = DATA_DIR
+        else:
+            slug = user_slug(user)
+            unique_slug = slug
+            suffix = 2
+            while unique_slug in used_slugs:
+                unique_slug = f"{slug}-{suffix}"
+                suffix += 1
+            used_slugs.add(unique_slug)
+            out_dir = USERS_DATA_DIR / unique_slug
+            out_dir.mkdir(parents=True, exist_ok=True)
+        generate_profile(config, user, cdn, out_dir)
 
     print("Done.")
 

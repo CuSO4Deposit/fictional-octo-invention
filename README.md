@@ -52,15 +52,13 @@ charts_json_path = "/path/to/cytus2/charts.json"
 info_dir = "/path/to/phigros"
 
 [pages]
-user = "your_user_id"
-# optional: merge records from several Y-Offline DB usernames into one page
-# db_users = ["your_user_id", "your_second_db_user"]
+users = ["your_user_id"]
 pjsk_jacket_cdn = "https://storage.sekai.best/sekai-jp-assets"
 ```
 
 Game sections are optional — only configured games will be generated.
 
-`[pages].user` is the name shown on the page. Set `db_users` to merge records
-from multiple Y-Offline usernames (for example after changing play settings and
-starting a new DB user) into one best pool and recent feed. It defaults to
-`[user]`.
+`[pages].users` lists the Y-Offline DB usernames to publish. The first user is
+built at the site root; each additional user gets its own pages under
+`users/<slug>/` (for example `users/cuso4d-ovredrive/`). The old single-user
+`user = "..."` form is still accepted.
