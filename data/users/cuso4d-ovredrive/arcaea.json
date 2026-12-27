@@ -1,9 +1,9 @@
 {
   "user": "CuSO4D -OVREDRIVE-",
-  "generated_at": 1798353654,
-  "ptt": 11.5514,
-  "b50_ptt": 11.4603,
-  "top10_ptt": 11.9155,
+  "generated_at": 1798381480,
+  "ptt": 11.554,
+  "b50_ptt": 11.4655,
+  "top10_ptt": 11.9346,
   "b50": [
     {
       "song_id": "halcyon",
@@ -84,6 +84,22 @@
       "accuracy": 0.98783,
       "time": 1795940759,
       "jacket_url": "jackets/arcaea/gloryroad.webp"
+    },
+    {
+      "song_id": "wishuponasnow",
+      "name": "Wish Upon a Snow",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9875106,
+      "play_ptt": 11.8755,
+      "pure": 1284,
+      "max_pure": 1157,
+      "far": 17,
+      "lost": 8,
+      "accuracy": 0.987395,
+      "time": 1798379602,
+      "jacket_url": "jackets/arcaea/wishuponasnow.webp"
     },
     {
       "song_id": "rainofconflict",
@@ -180,6 +196,22 @@
       "accuracy": 0.996889,
       "time": 1798348958,
       "jacket_url": "jackets/arcaea/tabootears.webp"
+    },
+    {
+      "song_id": "undyingmacula",
+      "name": "Undying Macula",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 101,
+      "score": 9909143,
+      "play_ptt": 11.6457,
+      "pure": 1233,
+      "max_pure": 1143,
+      "far": 11,
+      "lost": 6,
+      "accuracy": 0.9908,
+      "time": 1798378787,
+      "jacket_url": "jackets/arcaea/undyingmacula.webp"
     },
     {
       "song_id": "judgement",
@@ -342,22 +374,6 @@
       "jacket_url": "jackets/arcaea/devillicsphere.webp"
     },
     {
-      "song_id": "wishuponasnow",
-      "name": "Wish Upon a Snow",
-      "rating_class": 2,
-      "difficulty": "Future",
-      "rating": 105,
-      "score": 9779592,
-      "play_ptt": 11.432,
-      "pure": 1268,
-      "max_pure": 1136,
-      "far": 24,
-      "lost": 17,
-      "accuracy": 0.977846,
-      "time": 1798349187,
-      "jacket_url": "jackets/arcaea/wishuponasnow.webp"
-    },
-    {
       "song_id": "seclusion",
       "name": "Seclusion",
       "rating_class": 2,
@@ -438,6 +454,22 @@
       "jacket_url": "jackets/arcaea/hypnotize.webp"
     },
     {
+      "song_id": "capella",
+      "name": "Capella",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 102,
+      "score": 9828454,
+      "play_ptt": 11.3423,
+      "pure": 1128,
+      "max_pure": 1017,
+      "far": 22,
+      "lost": 9,
+      "accuracy": 0.982744,
+      "time": 1798379995,
+      "jacket_url": "jackets/arcaea/capella.webp"
+    },
+    {
       "song_id": "kamippoi",
       "name": "神っぽいな",
       "rating_class": 4,
@@ -502,6 +534,22 @@
       "jacket_url": "jackets/arcaea/thirdsun.webp"
     },
     {
+      "song_id": "xxium",
+      "name": "Xxium and Purple haze",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 99,
+      "score": 9844619,
+      "play_ptt": 11.1231,
+      "pure": 1161,
+      "max_pure": 1134,
+      "far": 5,
+      "lost": 16,
+      "accuracy": 0.984349,
+      "time": 1798379208,
+      "jacket_url": "jackets/arcaea/xxium.webp"
+    },
+    {
       "song_id": "maxrage",
       "name": "MAXRAGE",
       "rating_class": 2,
@@ -518,6 +566,22 @@
       "jacket_url": "jackets/arcaea/maxrage.webp"
     },
     {
+      "song_id": "snowwhite",
+      "name": "Snow White",
+      "rating_class": 3,
+      "difficulty": "Beyond",
+      "rating": 97,
+      "score": 9879740,
+      "play_ptt": 11.0987,
+      "pure": 1017,
+      "max_pure": 982,
+      "far": 3,
+      "lost": 11,
+      "accuracy": 0.987876,
+      "time": 1798379799,
+      "jacket_url": "jackets/arcaea/snowwhite.webp"
+    },
+    {
       "song_id": "gensounosatellite",
       "name": "幻想のサテライト",
       "rating_class": 4,
@@ -532,22 +596,6 @@
       "accuracy": 0.979807,
       "time": 1797952907,
       "jacket_url": "jackets/arcaea/gensounosatellite.webp"
-    },
-    {
-      "song_id": "capella",
-      "name": "Capella",
-      "rating_class": 2,
-      "difficulty": "Future",
-      "rating": 102,
-      "score": 9755130,
-      "play_ptt": 11.0504,
-      "pure": 1117,
-      "max_pure": 1032,
-      "far": 27,
-      "lost": 15,
-      "accuracy": 0.97541,
-      "time": 1798348179,
-      "jacket_url": "jackets/arcaea/capella.webp"
     },
     {
       "song_id": "blazingair",
@@ -728,6 +776,22 @@
       "jacket_url": "jackets/arcaea/gloryroad.webp"
     },
     {
+      "song_id": "wishuponasnow",
+      "name": "Wish Upon a Snow",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9875106,
+      "play_ptt": 11.8755,
+      "pure": 1284,
+      "max_pure": 1157,
+      "far": 17,
+      "lost": 8,
+      "accuracy": 0.987395,
+      "time": 1798379602,
+      "jacket_url": "jackets/arcaea/wishuponasnow.webp"
+    },
+    {
       "song_id": "rainofconflict",
       "name": "Rain of Conflict in a Radiant Abyss",
       "rating_class": 4,
@@ -790,22 +854,6 @@
       "accuracy": 0.981894,
       "time": 1795939652,
       "jacket_url": "jackets/arcaea/corpssansorganes.webp"
-    },
-    {
-      "song_id": "ringedgenesis",
-      "name": "Ringed Genesis",
-      "rating_class": 2,
-      "difficulty": "Future",
-      "rating": 108,
-      "score": 9765400,
-      "play_ptt": 11.6847,
-      "pure": 1113,
-      "max_pure": 1003,
-      "far": 12,
-      "lost": 21,
-      "accuracy": 0.97644,
-      "time": 1795938713,
-      "jacket_url": "jackets/arcaea/ringedgenesis.webp"
     }
   ],
   "trend": [
@@ -914,106 +962,134 @@
       "potential": 11.6936
     },
     {
+      "at": 1797687575,
+      "potential": 11.6834
+    },
+    {
       "at": 1797769793,
-      "potential": 11.7007
+      "potential": 11.6903
     },
     {
       "at": 1797770358,
-      "potential": 11.6654
+      "potential": 11.6563
     },
     {
       "at": 1797861629,
-      "potential": 11.6782
+      "potential": 11.6687
     },
     {
       "at": 1797952099,
-      "potential": 11.6634
+      "potential": 11.6546
     },
     {
       "at": 1797952286,
-      "potential": 11.6444
+      "potential": 11.6364
     },
     {
       "at": 1797952907,
-      "potential": 11.6287
+      "potential": 11.6214
     },
     {
       "at": 1797954367,
-      "potential": 11.5902
+      "potential": 11.5841
     },
     {
       "at": 1798030419,
-      "potential": 11.5968
+      "potential": 11.5905
     },
     {
       "at": 1798199365,
-      "potential": 11.595
+      "potential": 11.589
     },
     {
       "at": 1798206424,
-      "potential": 11.6131
+      "potential": 11.6066
     },
     {
       "at": 1798295208,
-      "potential": 11.6112
+      "potential": 11.6049
     },
     {
       "at": 1798295701,
-      "potential": 11.603
+      "potential": 11.5971
     },
     {
       "at": 1798296001,
-      "potential": 11.6013
+      "potential": 11.5955
     },
     {
       "at": 1798296234,
-      "potential": 11.5958
+      "potential": 11.5903
     },
     {
       "at": 1798296527,
-      "potential": 11.5941
+      "potential": 11.5888
     },
     {
       "at": 1798301057,
-      "potential": 11.5832
+      "potential": 11.5782
     },
     {
       "at": 1798301065,
-      "potential": 11.5881
+      "potential": 11.5831
     },
     {
       "at": 1798301428,
-      "potential": 11.5748
+      "potential": 11.5702
     },
     {
       "at": 1798348179,
-      "potential": 11.5632
+      "potential": 11.5589
     },
     {
       "at": 1798348360,
-      "potential": 11.5595
+      "potential": 11.5554
     },
     {
       "at": 1798348548,
-      "potential": 11.5569
+      "potential": 11.553
     },
     {
       "at": 1798348738,
-      "potential": 11.5475
+      "potential": 11.5438
     },
     {
       "at": 1798348958,
-      "potential": 11.5496
+      "potential": 11.5459
     },
     {
       "at": 1798349187,
-      "potential": 11.5472
+      "potential": 11.5437
     },
     {
       "at": 1798349407,
-      "potential": 11.5514
+      "potential": 11.5477
+    },
+    {
+      "at": 1798378787,
+      "potential": 11.5532
+    },
+    {
+      "at": 1798379208,
+      "potential": 11.5449
+    },
+    {
+      "at": 1798379397,
+      "potential": 11.5273
+    },
+    {
+      "at": 1798379602,
+      "potential": 11.5393
+    },
+    {
+      "at": 1798379799,
+      "potential": 11.5485
+    },
+    {
+      "at": 1798379995,
+      "potential": 11.554
     }
   ],
-  "trend_min": 11.5472,
+  "trend_min": 11.5273,
   "trend_max": 12.0684
 }

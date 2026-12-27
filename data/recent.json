@@ -1,7 +1,24 @@
 {
   "user": "CuSO4D",
-  "generated_at": 1798353654,
+  "generated_at": 1798381480,
   "recent": [
+    {
+      "song_id": "violaillyria",
+      "name": "Viola Illyria",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 95,
+      "score": 9903716,
+      "play_ptt": 11.0186,
+      "pure": 912,
+      "max_pure": 804,
+      "far": 12,
+      "lost": 3,
+      "accuracy": 0.990291,
+      "time": 1798380753,
+      "jacket_url": "jackets/arcaea/violaillyria.webp",
+      "game": "arcaea"
+    },
     {
       "song_id": "wishuponasnow",
       "name": "Wish Upon a Snow",
@@ -494,23 +511,6 @@
       "note": 1358,
       "accuracy": 0.999742,
       "time": 1792904632,
-      "jacket_url": "jackets/phigros/Retribution.nmyKryexe.webp",
-      "game": "phigros"
-    },
-    {
-      "song_id": "Retribution.nmyKryexe",
-      "name": "Retribution",
-      "rating_class": 2,
-      "difficulty": "IN",
-      "rating": 16.2,
-      "metric": 16.0915,
-      "perfect": 1354,
-      "good": 3,
-      "bad": 0,
-      "miss": 1,
-      "note": 1358,
-      "accuracy": 0.99849,
-      "time": 1792904429,
       "jacket_url": "jackets/phigros/Retribution.nmyKryexe.webp",
       "game": "phigros"
     }
