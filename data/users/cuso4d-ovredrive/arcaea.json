@@ -1,8 +1,8 @@
 {
   "user": "CuSO4D -OVREDRIVE-",
-  "generated_at": 1798302324,
-  "ptt": 11.5748,
-  "b50_ptt": 11.4746,
+  "generated_at": 1798349700,
+  "ptt": 11.5514,
+  "b50_ptt": 11.4603,
   "top10_ptt": 11.9155,
   "b50": [
     {
@@ -166,6 +166,22 @@
       "jacket_url": "jackets/arcaea/ringedgenesis.webp"
     },
     {
+      "song_id": "tabootears",
+      "name": "taboo tears you up 2017",
+      "rating_class": 4,
+      "difficulty": "Eternal",
+      "rating": 98,
+      "score": 9969948,
+      "play_ptt": 11.6497,
+      "pure": 1121,
+      "max_pure": 1060,
+      "far": 1,
+      "lost": 3,
+      "accuracy": 0.996889,
+      "time": 1798348958,
+      "jacket_url": "jackets/arcaea/tabootears.webp"
+    },
+    {
       "song_id": "judgement",
       "name": "Judgement",
       "rating_class": 2,
@@ -180,6 +196,22 @@
       "accuracy": 0.982542,
       "time": 1795955937,
       "jacket_url": "jackets/arcaea/judgement.webp"
+    },
+    {
+      "song_id": "tiferet",
+      "name": "Tiferet",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 103,
+      "score": 9848989,
+      "play_ptt": 11.5449,
+      "pure": 1063,
+      "max_pure": 923,
+      "far": 13,
+      "lost": 10,
+      "accuracy": 0.984807,
+      "time": 1798349407,
+      "jacket_url": "jackets/arcaea/tiferet.webp"
     },
     {
       "song_id": "un",
@@ -294,6 +326,38 @@
       "jacket_url": "jackets/arcaea/vainspire.webp"
     },
     {
+      "song_id": "devillicsphere",
+      "name": "Devillic Sphere",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 99,
+      "score": 9908047,
+      "play_ptt": 11.4402,
+      "pure": 1112,
+      "max_pure": 1050,
+      "far": 13,
+      "lost": 4,
+      "accuracy": 0.9907,
+      "time": 1798348548,
+      "jacket_url": "jackets/arcaea/devillicsphere.webp"
+    },
+    {
+      "song_id": "wishuponasnow",
+      "name": "Wish Upon a Snow",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9779592,
+      "play_ptt": 11.432,
+      "pure": 1268,
+      "max_pure": 1136,
+      "far": 24,
+      "lost": 17,
+      "accuracy": 0.977846,
+      "time": 1798349187,
+      "jacket_url": "jackets/arcaea/wishuponasnow.webp"
+    },
+    {
       "song_id": "seclusion",
       "name": "Seclusion",
       "rating_class": 2,
@@ -308,6 +372,22 @@
       "accuracy": 0.97394,
       "time": 1795939226,
       "jacket_url": "jackets/arcaea/seclusion.webp"
+    },
+    {
+      "song_id": "blacklotus",
+      "name": "Black Lotus",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 97,
+      "score": 9938717,
+      "play_ptt": 11.3936,
+      "pure": 957,
+      "max_pure": 894,
+      "far": 4,
+      "lost": 4,
+      "accuracy": 0.993782,
+      "time": 1798348360,
+      "jacket_url": "jackets/arcaea/blacklotus.webp"
     },
     {
       "song_id": "alterego",
@@ -356,22 +436,6 @@
       "accuracy": 0.989261,
       "time": 1798030419,
       "jacket_url": "jackets/arcaea/hypnotize.webp"
-    },
-    {
-      "song_id": "tiferet",
-      "name": "Tiferet",
-      "rating_class": 2,
-      "difficulty": "Future",
-      "rating": 103,
-      "score": 9807559,
-      "play_ptt": 11.3378,
-      "pure": 1052,
-      "max_pure": 930,
-      "far": 26,
-      "lost": 8,
-      "accuracy": 0.980663,
-      "time": 1798301065,
-      "jacket_url": "jackets/arcaea/tiferet.webp"
     },
     {
       "song_id": "kamippoi",
@@ -438,6 +502,22 @@
       "jacket_url": "jackets/arcaea/thirdsun.webp"
     },
     {
+      "song_id": "maxrage",
+      "name": "MAXRAGE",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 99,
+      "score": 9840603,
+      "play_ptt": 11.103,
+      "pure": 1161,
+      "max_pure": 1076,
+      "far": 8,
+      "lost": 15,
+      "accuracy": 0.983953,
+      "time": 1798348738,
+      "jacket_url": "jackets/arcaea/maxrage.webp"
+    },
+    {
       "song_id": "gensounosatellite",
       "name": "幻想のサテライト",
       "rating_class": 4,
@@ -452,6 +532,22 @@
       "accuracy": 0.979807,
       "time": 1797952907,
       "jacket_url": "jackets/arcaea/gensounosatellite.webp"
+    },
+    {
+      "song_id": "capella",
+      "name": "Capella",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 102,
+      "score": 9755130,
+      "play_ptt": 11.0504,
+      "pure": 1117,
+      "max_pure": 1032,
+      "far": 27,
+      "lost": 15,
+      "accuracy": 0.97541,
+      "time": 1798348179,
+      "jacket_url": "jackets/arcaea/capella.webp"
     },
     {
       "song_id": "blazingair",
@@ -888,8 +984,36 @@
     {
       "at": 1798301428,
       "potential": 11.5748
+    },
+    {
+      "at": 1798348179,
+      "potential": 11.5632
+    },
+    {
+      "at": 1798348360,
+      "potential": 11.5595
+    },
+    {
+      "at": 1798348548,
+      "potential": 11.5569
+    },
+    {
+      "at": 1798348738,
+      "potential": 11.5475
+    },
+    {
+      "at": 1798348958,
+      "potential": 11.5496
+    },
+    {
+      "at": 1798349187,
+      "potential": 11.5472
+    },
+    {
+      "at": 1798349407,
+      "potential": 11.5514
     }
   ],
-  "trend_min": 11.5727,
+  "trend_min": 11.5472,
   "trend_max": 12.0684
 }
