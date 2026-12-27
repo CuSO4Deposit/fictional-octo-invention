@@ -1,9 +1,9 @@
 {
   "user": "CuSO4D",
-  "generated_at": 1798349699,
-  "ptt": 11.5507,
-  "b50_ptt": 11.5158,
-  "top10_ptt": 11.7254,
+  "generated_at": 1798353654,
+  "ptt": 11.5609,
+  "b50_ptt": 11.5245,
+  "top10_ptt": 11.7432,
   "b50": [
     {
       "song_id": "viyellastears",
@@ -52,6 +52,22 @@
       "accuracy": 0.998122,
       "time": 1758558781,
       "jacket_url": "jackets/arcaea/arcahv.webp"
+    },
+    {
+      "song_id": "wishuponasnow",
+      "name": "Wish Upon a Snow",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9859822,
+      "play_ptt": 11.7991,
+      "pure": 1284,
+      "max_pure": 1152,
+      "far": 13,
+      "lost": 12,
+      "accuracy": 0.985867,
+      "time": 1798353648,
+      "jacket_url": "jackets/arcaea/wishuponasnow.webp"
     },
     {
       "song_id": "trapcrow",
@@ -788,22 +804,6 @@
       "accuracy": 0.995243,
       "time": 1775287786,
       "jacket_url": "jackets/arcaea/purgatorium.webp"
-    },
-    {
-      "song_id": "etherstrike",
-      "name": "Ether Strike",
-      "rating_class": 2,
-      "difficulty": "Future",
-      "rating": 103,
-      "score": 9812994,
-      "play_ptt": 11.365,
-      "pure": 1139,
-      "max_pure": 1029,
-      "far": 18,
-      "lost": 13,
-      "accuracy": 0.981197,
-      "time": 1770285942,
-      "jacket_url": "jackets/arcaea/etherstrike.webp"
     }
   ],
   "top10": [
@@ -854,6 +854,22 @@
       "accuracy": 0.998122,
       "time": 1758558781,
       "jacket_url": "jackets/arcaea/arcahv.webp"
+    },
+    {
+      "song_id": "wishuponasnow",
+      "name": "Wish Upon a Snow",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9859822,
+      "play_ptt": 11.7991,
+      "pure": 1284,
+      "max_pure": 1152,
+      "far": 13,
+      "lost": 12,
+      "accuracy": 0.985867,
+      "time": 1798353648,
+      "jacket_url": "jackets/arcaea/wishuponasnow.webp"
     },
     {
       "song_id": "trapcrow",
@@ -950,22 +966,6 @@
       "accuracy": 0.994787,
       "time": 1793450765,
       "jacket_url": "jackets/arcaea/andorxor.webp"
-    },
-    {
-      "song_id": "lethaeus",
-      "name": "Lethaeus",
-      "rating_class": 2,
-      "difficulty": "Future",
-      "rating": 97,
-      "score": 9984166,
-      "play_ptt": 11.6208,
-      "pure": 897,
-      "max_pure": 833,
-      "far": 3,
-      "lost": 0,
-      "accuracy": 0.998333,
-      "time": 1787552645,
-      "jacket_url": "jackets/arcaea/lethaeus.webp"
     }
   ],
   "trend": [
@@ -2288,8 +2288,12 @@
     {
       "at": 1793450765,
       "potential": 11.5507
+    },
+    {
+      "at": 1798353648,
+      "potential": 11.5609
     }
   ],
   "trend_min": 10.6321,
-  "trend_max": 11.5507
+  "trend_max": 11.5609
 }

@@ -1,7 +1,24 @@
 {
   "user": "CuSO4D",
-  "generated_at": 1798349700,
+  "generated_at": 1798353654,
   "recent": [
+    {
+      "song_id": "wishuponasnow",
+      "name": "Wish Upon a Snow",
+      "rating_class": 2,
+      "difficulty": "Future",
+      "rating": 105,
+      "score": 9859822,
+      "play_ptt": 11.7991,
+      "pure": 1284,
+      "max_pure": 1152,
+      "far": 13,
+      "lost": 12,
+      "accuracy": 0.985867,
+      "time": 1798353648,
+      "jacket_url": "jackets/arcaea/wishuponasnow.webp",
+      "game": "arcaea"
+    },
     {
       "song_id": "tiferet",
       "name": "Tiferet",
@@ -494,23 +511,6 @@
       "note": 1358,
       "accuracy": 0.99849,
       "time": 1792904429,
-      "jacket_url": "jackets/phigros/Retribution.nmyKryexe.webp",
-      "game": "phigros"
-    },
-    {
-      "song_id": "Retribution.nmyKryexe",
-      "name": "Retribution",
-      "rating_class": 2,
-      "difficulty": "IN",
-      "rating": 16.2,
-      "metric": 15.8966,
-      "perfect": 1349,
-      "good": 5,
-      "bad": 0,
-      "miss": 4,
-      "note": 1358,
-      "accuracy": 0.995766,
-      "time": 1792904255,
       "jacket_url": "jackets/phigros/Retribution.nmyKryexe.webp",
       "game": "phigros"
     }
